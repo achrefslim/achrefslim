@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="52" viewBox="0 0 250 52">
+<defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#7c4dff"/></linearGradient>
+<style>.l{font:700 16px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#eef5ff} .u{font:500 11px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#7f9bb8;letter-spacing:1px}
+.g{animation:g 3s ease-in-out infinite} @keyframes g{0%,100%{stroke-opacity:.55}50%{stroke-opacity:1}}</style></defs>
+<rect x="1" y="1" width="248" height="50" rx="25" fill="#0b1d33"/>
+<rect class="g" x="1" y="1" width="248" height="50" rx="25" fill="none" stroke="url(#s)" stroke-width="2"/>
+<circle cx="30" cy="26" r="14" fill="none" stroke="#00e5ff" stroke-width="3"/><path d="M24 26l4 4 8-8" fill="none" stroke="#00e5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="23" class="u">STATUS</text>
+<text x="62" y="40" class="l">Building every day</text>
+</svg>

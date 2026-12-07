@@ -5,9 +5,9 @@
 <a href="https://github.com/achrefslim"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=I+design+the+PCB%2C+write+the+firmware%2C+train+the+model.;ESP32+%E2%80%A2+Raspberry+Pi+%E2%80%A2+KNX+%E2%80%A2+LabVIEW+%E2%80%A2+Altium;YOLOv8+%E2%80%A2+LightGBM+%E2%80%A2+RAG+%E2%80%A2+Vision+LLMs;React+%E2%80%A2+Flutter+%E2%80%A2+FastAPI+%E2%80%A2+Firebase;Hardware+meets+software%2C+end+to+end." alt="Typing intro"/></a>
 
 <p>
-<a href="https://www.linkedin.com/in/slimen-achref-803747239"><img src="https://img.shields.io/badge/LinkedIn-Achref%20Slimen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<img src="https://img.shields.io/badge/Based%20in-Tunisia-E70013?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Tunisia"/>
-<img src="https://komarev.com/ghpvc/?username=achrefslim&style=for-the-badge&color=7c4dff&label=VISITORS" alt="Visitors"/>
+<a href="https://www.linkedin.com/in/slimen-achref-803747239"><img src="assets/btn_linkedin.svg" height="46" alt="LinkedIn"/></a>
+&nbsp;<img src="assets/btn_location.svg" height="46" alt="Sfax, Tunisia"/>
+&nbsp;<img src="assets/btn_status.svg" height="46" alt="Building every day"/>
 </p>
 
 </div>
