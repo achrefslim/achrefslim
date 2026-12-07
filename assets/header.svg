@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b18"/><stop offset="1" stop-color="#0b1d33"/></linearGradient>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#7c4dff"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#12304d" stroke-width="0.6"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>
+.t{fill:none;stroke:#16395c;stroke-width:3;stroke-linecap:round}
+.p{fill:none;stroke:#00e5ff;stroke-width:3;stroke-linecap:round;stroke-dasharray:40 900;stroke-dashoffset:940;filter:url(#glow);animation:run 4.5s linear infinite}
+@keyframes run{to{stroke-dashoffset:0}}
+.via{fill:#0b1d33;stroke:#2f6f9f;stroke-width:2}
+.name{font:800 64px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;letter-spacing:6px;fill:url(#g)}
+.role{font:500 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#c9d7e8;letter-spacing:1px}
+.key{fill:#0f2742;stroke:#3a6d99;stroke-width:1.5}
+.kt{font:700 16px 'Cascadia Code', Consolas, 'Courier New', monospace;fill:#e6f1ff}
+.sig{font:500 16px 'Cascadia Code', Consolas, 'Courier New', monospace;fill:#7f9bb8}
+.cur{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+.pulse{animation:pl 2.4s ease-in-out infinite} @keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+</style></defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/><rect width="1200" height="320" rx="18" fill="url(#grid)" opacity=".55"/>
+<path d="M0 60 H180 L220 100 H400" class="t"/><path d="M0 60 H180 L220 100 H400" class="p" style="animation-delay:0.00s"/><path d="M0 260 H120 L160 220 H250" class="t"/><path d="M0 260 H120 L160 220 H250" class="p" style="animation-delay:0.45s"/><path d="M1200 70 H1010 L970 110 H820" class="t"/><path d="M1200 70 H1010 L970 110 H820" class="p" style="animation-delay:0.90s"/><path d="M1200 250 H1080 L1040 210 H960" class="t"/><path d="M1200 250 H1080 L1040 210 H960" class="p" style="animation-delay:1.35s"/><path d="M0 160 H90" class="t"/><path d="M0 160 H90" class="p" style="animation-delay:1.80s"/><path d="M1200 160 H1100" class="t"/><path d="M1200 160 H1100" class="p" style="animation-delay:2.25s"/><path d="M300 0 V40 L340 80" class="t"/><path d="M300 0 V40 L340 80" class="p" style="animation-delay:2.70s"/><path d="M1000 320 V290 L970 260" class="t"/><path d="M1000 320 V290 L970 260" class="p" style="animation-delay:3.15s"/><path d="M520 320 V290" class="t"/><path d="M520 320 V290" class="p" style="animation-delay:3.60s"/><path d="M700 0 V30" class="t"/><path d="M700 0 V30" class="p" style="animation-delay:4.05s"/><circle cx="400" cy="100" r="4" class="via"/><circle cx="250" cy="220" r="4" class="via"/><circle cx="820" cy="110" r="4" class="via"/><circle cx="960" cy="210" r="4" class="via"/><circle cx="90" cy="160" r="4" class="via"/><circle cx="1100" cy="160" r="4" class="via"/><circle cx="340" cy="80" r="4" class="via"/><circle cx="970" cy="260" r="4" class="via"/><circle cx="520" cy="290" r="4" class="via"/><circle cx="700" cy="30" r="4" class="via"/>
+<g transform="translate(600 150)" text-anchor="middle">
+<text class="name" y="0">ACHREF SLIMEN</text>
+<text class="role" y="42">Embedded Systems  |  IoT  |  AI Engineer  |  Full Stack Developer</text>
+<g transform="translate(-235 78)">
+<text class="sig" x="0" y="20" text-anchor="start">&gt; life has no</text>
+<rect class="key" x="138" y="0" width="72" height="30" rx="6"/><text class="kt" x="174" y="21">CTRL</text>
+<text class="kt" x="225" y="21">+</text>
+<rect class="key" x="242" y="0" width="40" height="30" rx="6"/><text class="kt" x="262" y="21">Z</text>
+<rect x="294" y="6" width="11" height="20" fill="#00e5ff" class="cur"/>
+<text class="sig pulse" x="318" y="20" text-anchor="start">so build it right</text>
+</g></g>
+</svg>

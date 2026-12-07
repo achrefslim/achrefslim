@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="546" viewBox="0 0 1000 546">
+<style>
+.h{font:800 24px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#e6f1ff} .s{font:500 14px 'Cascadia Code', Consolas, 'Courier New', monospace;fill:#7f9bb8}
+.lt{font:700 18px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif} .ld{font:500 14px 'Cascadia Code', Consolas, 'Courier New', monospace;fill:#b8c7da}
+.dot{animation:d 2.1s ease-in-out infinite;opacity:.3} @keyframes d{0%,100%{opacity:.25}30%{opacity:1}}
+.row{animation:r 2.1s ease-in-out infinite} @keyframes r{0%,100%{opacity:.92}30%{opacity:1}}
+</style>
+<rect width="1000" height="546" rx="18" fill="#060e1c"/>
+<text x="40" y="44" class="h">From silicon to cloud</text>
+<text x="960" y="44" class="s" text-anchor="end">signal flows bottom to top</text>
+<line x1="930" y1="80" x2="930" y2="506" stroke="#1f3b5c" stroke-width="2" stroke-dasharray="4 6"/>
+<g class="row" style="animation-delay:1.75s">
+<rect x="40" y="70" width="920" height="64" rx="12" fill="#0d1b2e" stroke="#ff4d8d" stroke-opacity=".55"/>
+<rect x="40" y="70" width="8" height="64" rx="4" fill="#ff4d8d"/>
+<text x="70" y="98" class="lt" fill="#ff4d8d">AI and Data</text>
+<text x="70" y="120" class="ld">LightGBM • YOLOv8 • Vision LLM • RAG • YAMNet • SHAP</text>
+<circle cx="930" cy="102.0" r="7" fill="#ff4d8d" class="dot" style="animation-delay:1.75s"/>
+</g><g class="row" style="animation-delay:1.40s">
+<rect x="40" y="146" width="920" height="64" rx="12" fill="#0d1b2e" stroke="#7c4dff" stroke-opacity=".55"/>
+<rect x="40" y="146" width="8" height="64" rx="4" fill="#7c4dff"/>
+<text x="70" y="174" class="lt" fill="#7c4dff">Apps and Dashboards</text>
+<text x="70" y="196" class="ld">React • Flutter • Expo • Streamlit • Chrome extensions • PyQt</text>
+<circle cx="930" cy="178.0" r="7" fill="#7c4dff" class="dot" style="animation-delay:1.40s"/>
+</g><g class="row" style="animation-delay:1.05s">
+<rect x="40" y="222" width="920" height="64" rx="12" fill="#0d1b2e" stroke="#2979ff" stroke-opacity=".55"/>
+<rect x="40" y="222" width="8" height="64" rx="4" fill="#2979ff"/>
+<text x="70" y="250" class="lt" fill="#2979ff">Cloud and Backend</text>
+<text x="70" y="272" class="ld">Firebase • FastAPI • Flask • Express • MySQL • ChromaDB</text>
+<circle cx="930" cy="254.0" r="7" fill="#2979ff" class="dot" style="animation-delay:1.05s"/>
+</g><g class="row" style="animation-delay:0.70s">
+<rect x="40" y="298" width="920" height="64" rx="12" fill="#0d1b2e" stroke="#00b8d4" stroke-opacity=".55"/>
+<rect x="40" y="298" width="8" height="64" rx="4" fill="#00b8d4"/>
+<text x="70" y="326" class="lt" fill="#00b8d4">Connectivity</text>
+<text x="70" y="348" class="ld">Wi-Fi • BLE mesh • KNXnet/IP • REST • WebSocket • Telegram API</text>
+<circle cx="930" cy="330.0" r="7" fill="#00b8d4" class="dot" style="animation-delay:0.70s"/>
+</g><g class="row" style="animation-delay:0.35s">
+<rect x="40" y="374" width="920" height="64" rx="12" fill="#0d1b2e" stroke="#00c853" stroke-opacity=".55"/>
+<rect x="40" y="374" width="8" height="64" rx="4" fill="#00c853"/>
+<text x="70" y="402" class="lt" fill="#00c853">Firmware</text>
+<text x="70" y="424" class="ld">ESP32 • ATmega32 • Raspberry Pi • MicroPython • Arduino • LabVIEW</text>
+<circle cx="930" cy="406.0" r="7" fill="#00c853" class="dot" style="animation-delay:0.35s"/>
+</g><g class="row" style="animation-delay:0.00s">
+<rect x="40" y="450" width="920" height="64" rx="12" fill="#0d1b2e" stroke="#ffab00" stroke-opacity=".55"/>
+<rect x="40" y="450" width="8" height="64" rx="4" fill="#ffab00"/>
+<text x="70" y="478" class="lt" fill="#ffab00">Hardware</text>
+<text x="70" y="500" class="ld">PCB design (Altium) • sensors • actuators • power • analog filters</text>
+<circle cx="930" cy="482.0" r="7" fill="#ffab00" class="dot" style="animation-delay:0.00s"/>
+</g>
+</svg>
