@@ -2,11 +2,11 @@
 
 <img src="assets/header.svg" width="100%" alt="Achref Slimen"/>
 
-<a href="https://github.com/achrefslim"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=I+design+the+PCB%2C+write+the+firmware%2C+train+the+model.;ESP32+%E2%80%A2+Raspberry+Pi+%E2%80%A2+KNX+%E2%80%A2+LabVIEW+%E2%80%A2+Altium;YOLOv8+%E2%80%A2+LightGBM+%E2%80%A2+RAG+%E2%80%A2+Vision+LLMs;React+%E2%80%A2+Flutter+%E2%80%A2+FastAPI+%E2%80%A2+Firebase;Looking+for+a+PFE+internship+from+February+2027" alt="Typing intro"/></a>
+<a href="https://github.com/achrefslim"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=I+design+the+PCB%2C+write+the+firmware%2C+train+the+model.;ESP32+%E2%80%A2+Raspberry+Pi+%E2%80%A2+KNX+%E2%80%A2+LabVIEW+%E2%80%A2+Altium;YOLOv8+%E2%80%A2+LightGBM+%E2%80%A2+RAG+%E2%80%A2+Vision+LLMs;React+%E2%80%A2+Flutter+%E2%80%A2+FastAPI+%E2%80%A2+Firebase;Hardware+meets+software%2C+end+to+end." alt="Typing intro"/></a>
 
 <p>
 <a href="https://www.linkedin.com/in/slimen-achref-803747239"><img src="https://img.shields.io/badge/LinkedIn-Achref%20Slimen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<img src="https://img.shields.io/badge/Open%20to-PFE%20internship%20Feb%202027-00C853?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to PFE"/>
+<img src="https://img.shields.io/badge/Based%20in-Tunisia-E70013?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Tunisia"/>
 <img src="https://komarev.com/ghpvc/?username=achrefslim&style=for-the-badge&color=7c4dff&label=VISITORS" alt="Visitors"/>
 </p>
 
@@ -19,7 +19,7 @@ const struct Engineer achref = {
     .school     = "ENET'Com, Electronics & Communication Engineering (final year)",
     .builds     = { "PCBs", "firmware", "IoT systems", "AI models", "apps on top" },
     .currently  = "KNX automation, embedded Linux (Buildroot on Raspberry Pi 4), AI for smart grids",
-    .looking_for= "PFE internship starting February 2027",
+    .focus      = { "embedded systems", "IoT", "computer vision", "smart energy" },
     .motto      = "Life has no CTRL + Z",
 };
 ```
@@ -62,20 +62,30 @@ const struct Engineer achref = {
 ## 🧰 Toolbox
 
 <table align="center">
-<tr><td><b>Embedded & HW</b></td><td><img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,linux&theme=dark" height="40"/> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" height="28"/> <img src="https://img.shields.io/badge/Altium-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white" height="28"/> <img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=flat-square&logo=labview&logoColor=black" height="28"/> <img src="https://img.shields.io/badge/KNX-ETS5-3dcd58?style=flat-square" height="28"/></td></tr>
-<tr><td><b>AI & Data</b></td><td><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn&theme=dark" height="40"/> <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square" height="28"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" height="28"/></td></tr>
-<tr><td><b>Web & Mobile</b></td><td><img src="https://skillicons.dev/icons?i=java,ts,js,react,flutter,dart,nodejs,fastapi,flask&theme=dark" height="40"/></td></tr>
-<tr><td><b>Data & Cloud</b></td><td><img src="https://skillicons.dev/icons?i=firebase,mysql,postgres,mongodb,git,github,figma&theme=dark" height="40"/></td></tr>
+<tr><td align="center"><b>Embedded<br/>& Hardware</b></td><td><img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,linux&theme=dark" height="48"/> <img src="assets/icons/espressif.svg" height="48" alt="espressif"/> <img src="assets/icons/stmicroelectronics.svg" height="48" alt="stmicroelectronics"/> <img src="assets/icons/micropython.svg" height="48" alt="micropython"/> <img src="assets/icons/pcb.svg" height="48" alt="pcb"/> <img src="assets/icons/labview.svg" height="48" alt="labview"/> <img src="assets/icons/knx.svg" height="48" alt="knx"/></td></tr>
+<tr><td align="center"><b>AI<br/>& Data</b></td><td><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn&theme=dark" height="48"/> <img src="assets/icons/ultralytics.svg" height="48" alt="ultralytics"/> <img src="assets/icons/ollama.svg" height="48" alt="ollama"/> <img src="assets/icons/streamlit.svg" height="48" alt="streamlit"/></td></tr>
+<tr><td align="center"><b>Web<br/>& Mobile</b></td><td><img src="https://skillicons.dev/icons?i=java,ts,js,html,css,react,flutter,dart,nodejs,fastapi,flask&theme=dark" height="48"/></td></tr>
+<tr><td align="center"><b>Cloud<br/>& Tools</b></td><td><img src="https://skillicons.dev/icons?i=firebase,mysql,postgres,mongodb,git,github,vscode,figma&theme=dark" height="48"/></td></tr>
 </table>
 
-## 📈 Activity
+## 🐍 Contributions
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=achrefslim&bg_color=060e1c&color=00e5ff&line=7c4dff&point=00e5ff&area=true&area_color=7c4dff&hide_border=true&custom_title=Commits%20over%20time" width="100%" alt="Activity graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/achrefslim/achrefslim/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/achrefslim/achrefslim/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/achrefslim/achrefslim/output/github-snake-dark.svg" width="100%"/>
+</picture>
 </p>
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=achrefslim&background=060e1c&ring=7c4dff&fire=00e5ff&currStreakLabel=00e5ff&sideLabels=c9d7e8&dates=7f9bb8&currStreakNum=ffffff&sideNums=ffffff&stroke=16395c&hide_border=true" width="70%" alt="Streak"/>
 </p>
+
+<div align="center">
+
+**Let's build something that works in the real world.** &nbsp; <a href="https://www.linkedin.com/in/slimen-achref-803747239"><img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:7c4dff&height=110&section=footer" width="100%"/>
